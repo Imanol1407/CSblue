@@ -218,10 +218,6 @@ const Home = () => {
               {text.navSocial}
             </button>
             
-            <button onClick={toggleLang} className="flex items-center gap-2 px-3 py-1 rounded border border-gray-600 hover:border-cyan-500 text-xs font-bold uppercase cursor-pointer">
-              <Globe size={12} /> {activeLang === 'es' ? 'EN' : 'ES'}
-            </button>
-
             <a href="tel:8095863718" className="animate-wave bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white px-6 py-2 rounded-full font-bold text-sm uppercase tracking-wider transition-all border border-cyan-400/30">
               {text.btnCall}
             </a>
@@ -256,9 +252,9 @@ const Home = () => {
                  <img 
                    src={heroImage}
                    alt="Fachada Azul Casita" 
-                   className="w-full h-full object-cover opacity-70 blur-[2px] scale-105"
+                   className="w-full h-full object-cover opacity-80 scale-105"
                  />
-                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a1120] via-[#0a1120]/60 to-black/40"></div>
+                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a1120] via-[#0a1120]/40 to-black/20"></div>
               </div>
 
               <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto pt-12 animate-fade-in">
@@ -273,14 +269,20 @@ const Home = () => {
                   {text.heroDesc}
                 </p>
                 
-                <button 
-                  onClick={() => navigateTo('menu')}
-                  className="group relative px-8 py-4 bg-cyan-600 text-white font-bold text-lg uppercase tracking-widest overflow-hidden rounded-sm hover:bg-cyan-500 transition-all shadow-xl cursor-pointer"
-                >
-                  <span className="relative z-10 flex items-center gap-3">
-                     <Utensils size={20} /> {text.btnMenu}
-                  </span>
-                </button>
+                <div className="flex flex-col md:flex-row gap-4 justify-center items-center">
+                  <button 
+                    onClick={() => navigateTo('menu')}
+                    className="group relative px-8 py-4 bg-cyan-600 text-white font-bold text-lg uppercase tracking-widest overflow-hidden rounded-sm hover:bg-cyan-500 transition-all shadow-xl cursor-pointer"
+                  >
+                    <span className="relative z-10 flex items-center gap-3">
+                       <Utensils size={20} /> {text.btnMenu}
+                    </span>
+                  </button>
+                  
+                  <button onClick={toggleLang} className="flex items-center gap-2 px-6 py-4 rounded-sm border-2 border-white/20 hover:border-cyan-400 hover:bg-white/5 backdrop-blur-sm text-white font-bold text-lg uppercase tracking-widest transition-all cursor-pointer">
+                    <Globe size={20} /> {activeLang === 'es' ? 'English' : 'Español'}
+                  </button>
+                </div>
               </div>
             </section>
 
