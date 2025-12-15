@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, MapPin, Phone, Instagram, Facebook, Star, Calendar, Globe, Utensils, ArrowLeft, Clock, Navigation } from 'lucide-react';
-import heroImage from '@assets/stock_images/victorian_restaurant_494ab3e7.jpg';
+import heroImage from '@assets/image_1765828352296.png';
 import instagramImage from '@assets/stock_images/restaurant_interior__5229759c.jpg';
 import facebookImage from '@assets/stock_images/restaurant_bar_atmos_fb50cdf3.jpg';
 
@@ -256,9 +256,9 @@ const Home = () => {
                  <img 
                    src={heroImage}
                    alt="Fachada Azul Casita" 
-                   className="w-full h-full object-cover opacity-50 scale-105"
+                   className="w-full h-full object-cover opacity-70 blur-[2px] scale-105"
                  />
-                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a1120] via-[#0a1120]/50 to-black/30"></div>
+                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a1120] via-[#0a1120]/60 to-black/40"></div>
               </div>
 
               <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto pt-12 animate-fade-in">
